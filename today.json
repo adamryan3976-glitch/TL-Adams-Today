@@ -2,8 +2,7 @@
   "source": "projected",
   "cycleDay": "",
   "events": [
-    "Holodomor Memorial Day",
-    "Ascension Of Abdu'l-Bahá¡ begins"
+    "First day of Advent"
   ],
   "slots": [
     {
@@ -97,6 +96,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "noSchool": true
 }
