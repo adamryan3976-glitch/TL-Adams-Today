@@ -79,7 +79,12 @@
       "label": "Period 9",
       "time": "2:15 - 2:45",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans - Grade(s) 6, 7, Book Exchange - Exchanging Books"
+        }
+      ]
     },
     {
       "label": "Period 10",
