@@ -1,6 +1,6 @@
 {
   "source": "projected",
-  "cycleDay": "2",
+  "cycleDay": "3",
   "events": [],
   "slots": [
     {
@@ -13,18 +13,28 @@
       "label": "Period 1",
       "time": "8:45 - 9:15",
       "adams": "PREP",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Myles, Lyons, Yeates(Paulino) - Grade(s) Fri Jan 02 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Practicing for winter concert."
+        }
+      ]
     },
     {
       "label": "Period 2",
       "time": "9:15 - 9:45",
-      "adams": "Library",
-      "bookings": []
+      "adams": "Kanellis FDK Room 111",
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Myles, Lyons, Yeates(Paulino) - Grade(s) Fri Jan 02 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Practicing for winter concert."
+        }
+      ]
     },
     {
       "label": "Period 3",
       "time": "9:45 - 10:15",
-      "adams": "Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
@@ -36,7 +46,7 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Library",
+      "adams": "Library with E. Wright",
       "bookings": []
     },
     {
@@ -79,12 +89,7 @@
       "label": "Period 9",
       "time": "2:15 - 2:45",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Whillans - Grade(s) 6, 7, Book Exchange - Exchanging Books"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "Period 10",
@@ -99,6 +104,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "noSchool": false
 }
