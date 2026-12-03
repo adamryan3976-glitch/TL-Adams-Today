@@ -73,7 +73,12 @@
       "label": "PM Recess",
       "time": "2:00 - 2:15",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
+        }
+      ]
     },
     {
       "label": "Period 9",
@@ -90,13 +95,23 @@
       "label": "Period 10",
       "time": "2:45 - 3:15",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
+        }
+      ]
     },
     {
       "label": "After School",
       "time": "3:15 - 4:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
+        }
+      ]
     }
   ],
   "date": "2026-12-03",
