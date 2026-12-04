@@ -1,7 +1,9 @@
 {
   "source": "projected",
-  "cycleDay": "5",
-  "events": [],
+  "cycleDay": "1",
+  "events": [
+    "Hanukkah"
+  ],
   "slots": [
     {
       "label": "Before School",
@@ -18,13 +20,13 @@
     {
       "label": "Period 2",
       "time": "9:15 - 9:45",
-      "adams": "Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
       "label": "Period 3",
       "time": "9:45 - 10:15",
-      "adams": "Shepherd FDK Room 101",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
@@ -36,13 +38,13 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Kanellis FDK Room 111",
+      "adams": "Murray FDK Room 103",
       "bookings": []
     },
     {
       "label": "Period 5",
       "time": "11:00 - 11:30",
-      "adams": "Kanellis FDK Room 111",
+      "adams": "Library",
       "bookings": []
     },
     {
@@ -73,23 +75,13 @@
       "label": "PM Recess",
       "time": "2:00 - 2:15",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "Period 9",
       "time": "2:15 - 2:45",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Dubyk 102 -Book Exchange"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "Period 10",
@@ -98,7 +90,7 @@
       "bookings": [
         {
           "space": "Teaching Space",
-          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
+          "text": "Paulino - Grade(s) Fri Jan 02 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Tech time"
         }
       ]
     },
@@ -106,14 +98,9 @@
       "label": "After School",
       "time": "3:15 - 4:00",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Adams - Grade(s)  - Library Closed for Book Exchange"
-        }
-      ]
+      "bookings": []
     }
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "noSchool": false
 }
