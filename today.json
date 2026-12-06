@@ -3,7 +3,7 @@
   "cycleDay": "",
   "events": [
     "Hanukkah",
-    "International Volunteer Day"
+    "National Day of Remembrance and Actions on Violence Against Women"
   ],
   "slots": [
     {
@@ -97,6 +97,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "noSchool": true
 }
