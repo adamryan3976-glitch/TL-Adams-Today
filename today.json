@@ -1,8 +1,9 @@
 {
   "source": "projected",
-  "cycleDay": "2",
+  "cycleDay": "3",
   "events": [
-    "Hanukkah"
+    "Hanukkah",
+    "Bodhi Day"
   ],
   "slots": [
     {
@@ -20,24 +21,14 @@
     {
       "label": "Period 2",
       "time": "9:15 - 9:45",
-      "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Myles - Grade(s) 1 - Adams leading online coding lesson"
-        }
-      ]
+      "adams": "Kanellis FDK Room 111",
+      "bookings": []
     },
     {
       "label": "Period 3",
       "time": "9:45 - 10:15",
-      "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Myles - Grade(s) 1 - Adams leading online coding lesson"
-        }
-      ]
+      "adams": "Kanellis FDK Room 111",
+      "bookings": []
     },
     {
       "label": "AM Recess",
@@ -48,7 +39,7 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Library",
+      "adams": "Library with E. Wright",
       "bookings": []
     },
     {
@@ -67,45 +58,80 @@
       "label": "Period 6",
       "time": "12:30 - 1:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "Period 7",
       "time": "1:00 - 1:30",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "Period 8",
       "time": "1:30 - 2:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "PM Recess",
       "time": "2:00 - 2:15",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "Period 9",
       "time": "2:15 - 2:45",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "Period 10",
       "time": "2:45 - 3:15",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     },
     {
       "label": "After School",
       "time": "3:15 - 4:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Whillans, Adams, Paquin, Perkins, Wilson, Kooy - Grade(s) Inclusive Communities Team - Planning"
+        }
+      ]
     }
   ],
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "noSchool": false
 }
