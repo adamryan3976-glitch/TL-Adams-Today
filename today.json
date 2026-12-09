@@ -69,7 +69,12 @@
       "label": "Period 8",
       "time": "1:30 - 2:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "McMurtrie - Grade(s) Wed Mar 04 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Book Exchange"
+        }
+      ]
     },
     {
       "label": "PM Recess",
