@@ -1,6 +1,6 @@
 {
   "source": "projected",
-  "cycleDay": "4",
+  "cycleDay": "5",
   "events": [
     "Hanukkah"
   ],
@@ -38,20 +38,25 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Kanellis FDK Room 111 and Book Exchange in Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
       "label": "Period 5",
       "time": "11:00 - 11:30",
-      "adams": "Kanellis FDK Room 111 and Book Exchange in Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
       "label": "Lunch",
       "time": "11:30 - 12:30",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Paquin - Grade(s) 4, 5, 6, 7, 8 - D&D"
+        }
+      ]
     },
     {
       "label": "Period 6",
@@ -69,12 +74,7 @@
       "label": "Period 8",
       "time": "1:30 - 2:00",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "McMurtrie - Grade(s) Wed Mar 04 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Book Exchange"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "PM Recess",
@@ -89,7 +89,7 @@
       "bookings": [
         {
           "space": "Teaching Space",
-          "text": "Silverwood - Grade(s) Tue Feb 03 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Kinney Webinar"
+          "text": "Dubyk 102 -Book Exchange"
         }
       ]
     },
@@ -97,12 +97,7 @@
       "label": "Period 10",
       "time": "2:45 - 3:15",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Silverwood - Grade(s) Tue Feb 03 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Kinney Webinar"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "After School",
@@ -111,6 +106,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "noSchool": false
 }
