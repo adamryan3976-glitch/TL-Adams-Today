@@ -68,7 +68,12 @@
       "label": "Period 7",
       "time": "1:00 - 1:30",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Moore - Grade(s) Sun Apr 05 2026 00:00:00 GMT-0400 (Eastern Daylight Time) - Book exchange"
+        }
+      ]
     },
     {
       "label": "Period 8",
