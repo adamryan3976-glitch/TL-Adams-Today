@@ -49,7 +49,12 @@
       "label": "Lunch",
       "time": "11:30 - 12:30",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Daré - Grade(s) 6, 7, 8, French - Student French Presentations"
+        }
+      ]
     },
     {
       "label": "Period 6",
