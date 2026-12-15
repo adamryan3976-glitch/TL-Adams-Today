@@ -1,6 +1,6 @@
 {
   "source": "projected",
-  "cycleDay": "2",
+  "cycleDay": "3",
   "events": [],
   "slots": [
     {
@@ -18,13 +18,13 @@
     {
       "label": "Period 2",
       "time": "9:15 - 9:45",
-      "adams": "Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
       "label": "Period 3",
       "time": "9:45 - 10:15",
-      "adams": "Library",
+      "adams": "Kanellis FDK Room 111",
       "bookings": []
     },
     {
@@ -36,13 +36,8 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Daré - Grade(s) 6, 7, 8, French - Student Presentations"
-        }
-      ]
+      "adams": "Library with E. Wright",
+      "bookings": []
     },
     {
       "label": "Period 5",
@@ -54,12 +49,7 @@
       "label": "Lunch",
       "time": "11:30 - 12:30",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Daré - Grade(s) 6, 7, 8, French - Student Presentations"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "Period 6",
@@ -104,6 +94,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "noSchool": false
 }
