@@ -1,7 +1,9 @@
 {
   "source": "projected",
-  "cycleDay": "3",
-  "events": [],
+  "cycleDay": "4",
+  "events": [
+    "Las Posadas"
+  ],
   "slots": [
     {
       "label": "Before School",
@@ -18,13 +20,13 @@
     {
       "label": "Period 2",
       "time": "9:15 - 9:45",
-      "adams": "Kanellis FDK Room 111",
+      "adams": "Library",
       "bookings": []
     },
     {
       "label": "Period 3",
       "time": "9:45 - 10:15",
-      "adams": "Kanellis FDK Room 111",
+      "adams": "Shepherd FDK Room 101",
       "bookings": []
     },
     {
@@ -36,25 +38,20 @@
     {
       "label": "Period 4",
       "time": "10:30 - 11:00",
-      "adams": "Library with E. Wright",
+      "adams": "Kanellis FDK Room 111 and Book Exchange in Library",
       "bookings": []
     },
     {
       "label": "Period 5",
       "time": "11:00 - 11:30",
-      "adams": "Library",
+      "adams": "Kanellis FDK Room 111 and Book Exchange in Library",
       "bookings": []
     },
     {
       "label": "Lunch",
       "time": "11:30 - 12:30",
       "adams": "Library",
-      "bookings": [
-        {
-          "space": "Teaching Space",
-          "text": "Daré - Grade(s) 6, 7, 8, French - Student French Presentations"
-        }
-      ]
+      "bookings": []
     },
     {
       "label": "Period 6",
@@ -72,7 +69,12 @@
       "label": "Period 8",
       "time": "1:30 - 2:00",
       "adams": "Library",
-      "bookings": []
+      "bookings": [
+        {
+          "space": "Teaching Space",
+          "text": "Paulino - Grade(s) Fri Jan 02 2026 00:00:00 GMT-0500 (Eastern Standard Time) - Book exchange"
+        }
+      ]
     },
     {
       "label": "PM Recess",
@@ -99,6 +101,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "noSchool": false
 }
