@@ -2,7 +2,10 @@
   "source": "projected",
   "cycleDay": "",
   "events": [
-    "Las Posadas"
+    "Winter Break",
+    "Las Posadas",
+    "Winter Solstice",
+    "Shab-e Yalda"
   ],
   "slots": [
     {
@@ -96,6 +99,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "noSchool": true
 }
