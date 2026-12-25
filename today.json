@@ -3,7 +3,7 @@
   "cycleDay": "",
   "events": [
     "Winter Break",
-    "Las Posadas"
+    "Christmas Day"
   ],
   "slots": [
     {
@@ -97,6 +97,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "noSchool": true
 }
