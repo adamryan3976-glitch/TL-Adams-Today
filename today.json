@@ -3,7 +3,8 @@
   "cycleDay": "",
   "events": [
     "Winter Break",
-    "Christmas Day"
+    "Boxing Day",
+    "Kwanzaa"
   ],
   "slots": [
     {
@@ -97,6 +98,6 @@
       "bookings": []
     }
   ],
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "noSchool": true
 }
