@@ -2,9 +2,7 @@
   "source": "projected",
   "cycleDay": "",
   "events": [
-    "Winter Break",
-    "Kwanzaa",
-    "New Years Day"
+    "Kwanzaa"
   ],
   "slots": [
     {
@@ -98,6 +96,6 @@
       "bookings": []
     }
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "noSchool": true
 }
